@@ -29,22 +29,10 @@ website:
         text: Biblioteca
       - href: seguro-simples/index.qmd
         text: Seguro sem mistério
-      - href: agenda.qmd
-        text: Oficinas
       - href: diario/index.qmd
         text: Diário de bordo
       - href: sobre.qmd
         text: O projeto
-    right:
-      - icon: youtube
-        href: https://www.youtube.com/@SEU-CANAL
-        aria-label: YouTube
-      - icon: instagram
-        href: https://www.instagram.com/SEU-PERFIL
-        aria-label: Instagram
-      - icon: github
-        href: https://github.com/observatorio-sinistros
-        aria-label: GitHub
 
   page-footer:
     left: |
