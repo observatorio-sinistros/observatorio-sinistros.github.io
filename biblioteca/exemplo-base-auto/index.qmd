@@ -1,0 +1,62 @@
+---
+title: "Base simulada: carteira de seguro de automóvel"
+description: "10 mil apólices fictícias com número e valor de sinistros, prontas para exercícios de precificação."
+author:
+  - "Nome do(a) discente"
+date: "2026-10-30"
+categories: [Base de dados, Script R, Automóvel]
+image: capa.svg
+---
+
+::: {.ficha-material}
+Tipo
+: Base de dados simulada (CSV) + script R
+
+Tamanho
+: 10.000 linhas · 7 colunas
+
+Licença
+: CC BY 4.0, pode usar em aulas, TCCs e cursos citando a fonte
+:::
+
+::: {.callout-note}
+## Dados 100% simulados
+Nenhuma linha desta base corresponde a uma pessoa ou apólice real. Os parâmetros foram escolhidos para reproduzir padrões típicos de uma carteira de automóveis.
+:::
+
+## Baixar
+
+[[]{.bi .bi-filetype-csv} Baixar a base (CSV)](../../arquivos/bases/carteira-auto.csv){.btn .btn-primary}
+[[]{.bi .bi-code-slash} Baixar o script (R)](../../arquivos/scripts/simula-carteira-auto.R){.btn .btn-outline-primary}
+
+## Dicionário de variáveis
+
+| Variável      | Descrição                               | Tipo     |
+|---------------|-----------------------------------------|----------|
+| `id`          | Identificador da apólice                | inteiro  |
+| `idade`       | Idade do condutor principal             | inteiro  |
+| `regiao`      | Região de circulação                    | texto    |
+| `exposicao`   | Fração do ano coberta                   | número   |
+| `n_sinistros` | Número de sinistros no período          | inteiro  |
+| `valor_total` | Soma das indenizações (R$)              | número   |
+| `premio`      | Prêmio cobrado (R$)                     | número   |
+
+## Como a base foi gerada
+
+O número de sinistros segue uma Poisson e cada indenização segue uma Gama. O trecho principal do script:
+
+```r
+set.seed(2026)
+n <- 10000
+idade     <- sample(18:80, n, replace = TRUE)
+exposicao <- runif(n, 0.25, 1)
+lambda    <- exposicao * ifelse(idade < 25, 0.25, 0.10)
+n_sin     <- rpois(n, lambda)
+valor     <- sapply(n_sin, function(k) sum(rgamma(k, shape = 2, rate = 2 / 4000)))
+```
+
+## Ideias de exercício
+
+1. Estime a frequência média de sinistros por faixa etária.
+2. Ajuste uma Gama aos valores individuais e compare com os parâmetros usados na simulação.
+3. Calcule o prêmio puro por faixa etária.

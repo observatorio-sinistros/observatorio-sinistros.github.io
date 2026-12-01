@@ -1,0 +1,21 @@
+---
+title: "O que é um sinistro?"
+description: "É o acontecimento coberto pelo seguro que gera o direito à indenização."
+order: 1
+---
+
+::: {.em-uma-frase}
+Sinistro é o evento previsto na apólice (um roubo, uma batida, um alagamento) que dá ao segurado o direito de receber a indenização.
+:::
+
+## Um exemplo
+
+Escreva aqui um exemplo concreto e curto, com valores redondos.
+
+## Por que isso importa para você
+
+Explique em 2 ou 3 frases o impacto prático para quem contrata um seguro.
+
+## Para saber mais
+
+- [Quanto custa um sinistro? (vídeo)](../biblioteca/exemplo-video-severidade/index.qmd)

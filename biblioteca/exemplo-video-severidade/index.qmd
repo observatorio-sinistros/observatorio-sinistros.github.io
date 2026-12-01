@@ -1,0 +1,33 @@
+---
+title: "Quanto custa um sinistro? Severidade em 5 minutos"
+description: "Vídeo curto que explica por que poucos sinistros muito caros pesam tanto no preço do seguro."
+author:
+  - "Nome do(a) discente"
+date: "2026-11-10"
+categories: [Vídeo, Residencial]
+image: capa.svg
+---
+
+::: {.ficha-material}
+Tipo
+: Vídeo (5 min)
+
+Público
+: Público em geral
+
+Ramo
+: Seguro residencial
+:::
+
+<!-- Troque o endereço abaixo pelo link do vídeo no YouTube do projeto -->
+{{< video https://www.youtube.com/watch?v=ID_DO_VIDEO >}}
+
+## Pontos principais
+
+- O que é a **severidade** de um sinistro.
+- Por que a média engana quando existem valores extremos.
+- Como isso aparece no preço que o segurado paga.
+
+## Quer se aprofundar?
+
+Veja também a apostila [Quantas vezes um sinistro acontece?](../exemplo-apostila-frequencia/index.qmd)

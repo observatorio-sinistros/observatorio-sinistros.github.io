@@ -1,0 +1,46 @@
+---
+title: "Quantas vezes um sinistro acontece? Modelos de frequência"
+description: "Apostila introdutória sobre como contar sinistros com as distribuições Poisson e Binomial Negativa."
+author:
+  - "Nome do(a) discente"
+  - "Leandro Ferreira (orientação)"
+date: "2026-11-20"
+categories: [Apostila, Automóvel]
+image: capa.svg
+draft: false
+---
+
+<!--
+  MODELO DE MATERIAL: copie esta pasta inteira, renomeie e troque o conteúdo.
+  O nome da pasta vira o endereço da página: /biblioteca/nome-da-pasta/
+-->
+
+::: {.ficha-material}
+Tipo
+: Apostila (PDF, 24 páginas)
+
+Público
+: Estudantes e pessoas interessadas em seguros, sem pré-requisito de cálculo
+
+Ramo
+: Seguro de automóvel
+
+Versão
+: 1.0 · revisada pela coordenação
+:::
+
+## Sobre esta apostila
+
+Escreva aqui um resumo de 1 ou 2 parágrafos, em linguagem acessível: o que a pessoa vai aprender e por que isso importa para quem contrata um seguro.
+
+## Baixar
+
+[[]{.bi .bi-file-earmark-pdf} Baixar a apostila (PDF)](../../arquivos/apostilas/exemplo-frequencia.pdf){.btn .btn-primary}
+
+## Ler aqui mesmo
+
+<iframe src="../../arquivos/apostilas/exemplo-frequencia.pdf" width="100%" height="700" style="border:1px solid #ddd; border-radius:8px;"></iframe>
+
+## Como citar
+
+> SOBRENOME, Nome; FERREIRA, Leandro. *Quantas vezes um sinistro acontece? Modelos de frequência*. Observatório de Experiências de Sinistros, UNIFAL-MG, 2026. Disponível em: <https://observatorio-sinistros.github.io/biblioteca/exemplo-apostila-frequencia/>.

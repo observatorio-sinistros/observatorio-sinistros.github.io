@@ -1,0 +1,22 @@
+---
+title: "Como se calcula o preço do seguro?"
+description: "O prêmio parte da perda média esperada: quantas vezes o sinistro ocorre vezes quanto ele custa."
+order: 3
+---
+
+::: {.em-uma-frase}
+O preço do seguro começa pela perda média esperada (frequência × custo médio) e depois recebe carregamentos para despesas, margem de segurança e impostos.
+:::
+
+## Um exemplo
+
+Se 1 em cada 10 carros sofre um sinistro por ano e cada sinistro custa em média R\$ 4.000, a perda média por carro é
+
+$$
+\text{prêmio puro} = 0{,}10 \times 4.000 = \text{R\$ } 400.
+$$
+
+## Para saber mais
+
+- [Modelos de frequência (apostila)](../biblioteca/exemplo-apostila-frequencia/index.qmd)
+- [Base simulada de automóvel](../biblioteca/exemplo-base-auto/index.qmd)

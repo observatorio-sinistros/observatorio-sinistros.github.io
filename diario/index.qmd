@@ -1,0 +1,13 @@
+---
+title: "Diário de bordo"
+subtitle: "Bastidores do observatório: o que a equipe está estudando, construindo e aprendendo."
+toc: false
+listing:
+  contents: "posts/*.qmd"
+  type: default
+  sort: "date desc"
+  categories: true
+  feed: true
+  fields: [date, title, author, description, categories]
+  date-format: "D [de] MMMM [de] YYYY"
+---

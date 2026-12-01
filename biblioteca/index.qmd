@@ -1,0 +1,21 @@
+---
+title: "Biblioteca"
+subtitle: "Apostilas, vídeos, bases de dados simuladas e scripts produzidos pela equipe do observatório. Tudo é gratuito e pode ser reutilizado citando a fonte."
+toc: false
+listing:
+  contents: "*/index.qmd"
+  type: grid
+  grid-columns: 3
+  sort: "date desc"
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  fields: [image, date, title, author, categories, description]
+  field-display-names:
+    date: "Publicado em"
+    author: "Autoria"
+  image-placeholder: ../imagens/capa-padrao.svg
+  date-format: "MMM YYYY"
+---
+
+Use as categorias ao lado para filtrar por **tipo de material** (Apostila, Vídeo, Base de dados, Script) ou por **ramo de seguro** (Automóvel, Residencial, Vida…).

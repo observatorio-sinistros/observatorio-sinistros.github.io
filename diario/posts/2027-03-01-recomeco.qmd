@@ -1,0 +1,11 @@
+---
+title: "O observatório está no ar"
+description: "Começa o segundo ciclo do projeto, agora com foco em levar os materiais ao público."
+author: "Equipe do Observatório"
+date: "2027-03-01"
+categories: [Notícias]
+---
+
+Em 2026 a equipe estudou modelos de frequência, severidade e perdas agregadas, construiu bases de dados simuladas e produziu apostilas e vídeos. Em 2027 o objetivo é revisar esse acervo e colocá-lo à disposição de todos, aqui no site, nas redes sociais e em oficinas abertas.
+
+Fique de olho na [Biblioteca](../../biblioteca/index.qmd) e na [agenda de oficinas](../../agenda.qmd).

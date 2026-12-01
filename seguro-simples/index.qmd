@@ -1,0 +1,17 @@
+---
+title: "Seguro sem mistério"
+subtitle: "Conceitos de seguro explicados em linguagem do dia a dia, para quem não é da área."
+toc: false
+listing:
+  contents: "*.qmd"
+  type: table
+  sort: "order"
+  fields: [title, description]
+  field-display-names:
+    title: "Tema"
+    description: "Em uma frase"
+  filter-ui: false
+  sort-ui: false
+---
+
+Cada página traz a ideia principal **em uma frase**, um exemplo concreto e, quando houver, um material da biblioteca para aprofundar.

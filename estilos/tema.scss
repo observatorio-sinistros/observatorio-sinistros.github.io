@@ -1,0 +1,73 @@
+/*-- scss:defaults --*/
+
+// Paleta do Observatório: petróleo (confiança, dados) + âmbar (alerta, sinistro)
+$petroleo:  #0f4c5c;
+$petroleo-2:#1b6b7d;
+$ambar:     #e8a33d;
+$areia:     #f7f4ee;
+$tinta:     #1f2a30;
+
+$primary:   $petroleo;
+$secondary: $petroleo-2;
+$warning:   $ambar;
+$body-bg:   #ffffff;
+$body-color:$tinta;
+$link-color:$petroleo-2;
+
+$navbar-bg: $petroleo;
+$navbar-fg: #ffffff;
+$navbar-hl: $ambar;
+$footer-bg: $areia;
+
+$font-family-sans-serif: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+$headings-font-family:   "Merriweather", Georgia, serif;
+$headings-font-weight:   700;
+$border-radius:          0.6rem;
+
+/*-- scss:rules --*/
+
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Source+Sans+3:wght@400;600&display=swap');
+
+.navbar { border-bottom: 4px solid $ambar; }
+
+// Faixa de abertura da página inicial
+.capa {
+  background: linear-gradient(135deg, $petroleo 0%, $petroleo-2 100%);
+  color: #fff;
+  border-radius: $border-radius;
+  padding: 2.5rem 2rem;
+  margin: 1rem 0 2rem;
+  h1, h2, p { color: #fff; }
+  h1 { border: none; margin-top: 0; }
+  .lead { font-size: 1.2rem; opacity: .95; }
+  .btn-capa {
+    display: inline-block; margin: .6rem .6rem 0 0; padding: .55rem 1.1rem;
+    border-radius: 2rem; font-weight: 600; text-decoration: none;
+    background: $ambar; color: $tinta;
+    &.contorno { background: transparent; color: #fff; border: 2px solid #fff; }
+  }
+}
+
+// Cartões dos três eixos
+.eixos {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem; margin: 1.5rem 0 2rem;
+  .eixo {
+    background: $areia; border-left: 5px solid $ambar;
+    border-radius: $border-radius; padding: 1.1rem 1.2rem;
+    h3 { margin-top: 0; font-size: 1.1rem; color: $petroleo; }
+    p { margin-bottom: 0; }
+  }
+}
+
+// Selo de tipo de material nos cartões da biblioteca
+.quarto-listing .listing-categories .listing-category {
+  background: $areia; color: $petroleo; border-color: $petroleo-2;
+}
+
+// Caixa "Em uma frase" das páginas do Seguro sem mistério
+.em-uma-frase {
+  background: #fff8ea; border: 1px solid $ambar; border-radius: $border-radius;
+  padding: 1rem 1.2rem; margin: 1rem 0 1.5rem; font-size: 1.1rem;
+  &::before { content: "Em uma frase · "; font-weight: 700; color: $petroleo; }
+}

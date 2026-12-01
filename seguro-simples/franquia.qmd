@@ -1,0 +1,17 @@
+---
+title: "O que é franquia?"
+description: "É a parte do prejuízo que fica por conta do segurado antes de o seguro pagar."
+order: 2
+---
+
+::: {.em-uma-frase}
+Franquia é o valor do prejuízo que o próprio segurado paga; o seguro só indeniza o que passar desse valor.
+:::
+
+## Um exemplo
+
+Um conserto de R\$ 5.000 com franquia de R\$ 2.000: o segurado paga R\$ 2.000 e a seguradora, R\$ 3.000. Se o conserto custar R\$ 1.500, o seguro não paga nada.
+
+## Por que isso importa para você
+
+Franquias maiores deixam o seguro mais barato, porque a seguradora deixa de pagar os prejuízos pequenos, que são os mais frequentes.
