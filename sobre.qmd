@@ -19,13 +19,6 @@ Precificar um seguro exige entender **com que frequência** os sinistros acontec
 **Prof. Leandro Ferreira**, Instituto de Ciências Sociais Aplicadas (ICSA), UNIFAL-MG
 :::
 
-### Discentes · ciclo 2027
-
-<!-- Atualize a lista a cada ciclo. Confirme com cada discente se autoriza a divulgação do nome. -->
-
-- Nome Sobrenome
-- Nome Sobrenome
-
 ### Participaram em 2026
 
 - Ana Clara Rosa Rodrigues
@@ -41,10 +34,10 @@ Precificar um seguro exige entender **com que frequência** os sinistros acontec
 
 ## Vínculos
 
-- **Extensão:** projeto PREAE 10044, registrado no SIEC/UNIFAL-MG · Linha: Educação Profissional
+- **Extensão:** projeto de extensão registrado no SIEC/UNIFAL-MG
 - **Pesquisa:** grupo CNPq *Núcleo de Estudos Interdisciplinares em Ciências Atuariais*
 - **Ensino:** Estatística, Fundamentos de Programação, Cálculo de Probabilidade, Matemática Atuarial, Inferência Estatística, Análise de Regressão, Teoria do Risco e Precificação Atuarial
-- **ODS 4:** Educação de Qualidade
+
 
 ## Contato
 
