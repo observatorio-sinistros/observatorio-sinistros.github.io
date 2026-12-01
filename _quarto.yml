@@ -39,9 +39,6 @@ website:
       Observatório de Experiências de Sinistros · ICSA · UNIFAL-MG, Campus Varginha
     center: |
       Conteúdo sob licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt_BR)
-    right:
-      - text: Como contribuir
-        href: contribuir.qmd
 
 format:
   html:
