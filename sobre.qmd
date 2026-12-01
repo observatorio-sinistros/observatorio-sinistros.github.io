@@ -48,4 +48,4 @@ Precificar um seguro exige entender **com que frequência** os sinistros acontec
 
 ## Contato
 
-[]{.bi .bi-envelope} Escreva para <email-do-projeto@unifal-mg.edu.br>
+[]{.bi .bi-envelope} Escreva para <leandro.ferreira@unifal-mg.edu.br>
