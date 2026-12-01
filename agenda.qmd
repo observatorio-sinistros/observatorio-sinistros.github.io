@@ -1,0 +1,21 @@
+---
+title: "Oficinas e eventos"
+subtitle: "Minicursos, oficinas e seminários abertos às comunidades interna e externa."
+toc: false
+---
+
+## Próximas atividades
+
+| Data | Atividade | Formato | Público | Inscrição |
+|------|-----------|---------|---------|-----------|
+| a definir | Oficina: entendendo a apólice do seu carro | Presencial · Campus Varginha | Público em geral | [formulário](#) |
+| a definir | Minicurso: simulando sinistros no R | Online | Estudantes | [formulário](#) |
+
+## Já realizadas
+
+Nenhuma atividade registrada ainda. Ao concluir uma oficina, mova a linha para cá e publique um relato no [Diário de bordo](diario/index.qmd).
+
+::: {.callout-tip}
+## Participou de alguma atividade?
+Sua opinião ajuda a melhorar os materiais. [Responda à avaliação](#) (formulário eletrônico, 2 minutos).
+:::

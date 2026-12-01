@@ -1,0 +1,75 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - "arquivos/**"
+
+lang: pt-BR
+
+website:
+  title: "Observatório de Experiências de Sinistros"
+  description: "Projeto de extensão da UNIFAL-MG que traduz a análise atuarial de sinistros em materiais abertos de educação securitária."
+  site-url: "https://observatorio-sinistros.github.io"
+  repo-url: "https://github.com/observatorio-sinistros/observatorio-sinistros.github.io"
+  favicon: imagens/favicon.svg
+  open-graph: true
+  search:
+    location: navbar
+    type: overlay
+  page-navigation: true
+  back-to-top-navigation: true
+
+  navbar:
+    logo: imagens/logo.svg
+    title: "Observatório de Sinistros"
+    left:
+      - href: index.qmd
+        text: Início
+      - href: biblioteca/index.qmd
+        text: Biblioteca
+      - href: seguro-simples/index.qmd
+        text: Seguro sem mistério
+      - href: agenda.qmd
+        text: Oficinas
+      - href: diario/index.qmd
+        text: Diário de bordo
+      - href: sobre.qmd
+        text: O projeto
+    right:
+      - icon: youtube
+        href: https://www.youtube.com/@SEU-CANAL
+        aria-label: YouTube
+      - icon: instagram
+        href: https://www.instagram.com/SEU-PERFIL
+        aria-label: Instagram
+      - icon: github
+        href: https://github.com/observatorio-sinistros
+        aria-label: GitHub
+
+  page-footer:
+    left: |
+      Observatório de Experiências de Sinistros · ICSA · UNIFAL-MG, Campus Varginha
+    center: |
+      Conteúdo sob licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt_BR)
+    right:
+      - text: Como contribuir
+        href: contribuir.qmd
+
+format:
+  html:
+    theme:
+      light: [cosmo, estilos/tema.scss]
+    css: estilos/extra.css
+    toc: true
+    toc-title: "Nesta página"
+    toc-location: right
+    smooth-scroll: true
+    link-external-newwindow: true
+    code-copy: true
+    code-fold: show
+    lightbox: true
+    grid:
+      body-width: 860px
+
+execute:
+  freeze: auto

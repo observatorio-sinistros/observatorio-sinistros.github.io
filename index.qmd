@@ -1,0 +1,50 @@
+---
+title: "Observatório de Experiências de Sinistros"
+page-layout: full
+toc: false
+title-block-style: none
+listing:
+  id: recentes
+  contents: biblioteca/*/index.qmd
+  type: grid
+  grid-columns: 3
+  sort: "date desc"
+  max-items: 3
+  fields: [image, title, categories, description]
+  image-placeholder: imagens/capa-padrao.svg
+---
+
+::: {.capa}
+# Entender o risco é o primeiro passo para se proteger.
+
+[Estudantes de Ciências Atuariais da UNIFAL-MG analisam dados de sinistros e transformam o que aprendem em apostilas, vídeos e oficinas abertas a qualquer pessoa.]{.lead}
+
+[Explorar a biblioteca](biblioteca/index.qmd){.btn-capa}
+[Seguro sem mistério](seguro-simples/index.qmd){.btn-capa .contorno}
+:::
+
+## Como o observatório funciona
+
+::: {.eixos}
+::: {.eixo}
+### 1 · Estudar
+Os discentes estudam modelos de **frequência**, **severidade** e **perdas agregadas**, a base do cálculo de prêmios.
+:::
+
+::: {.eixo}
+### 2 · Simular
+Como dados reais de seguradoras são sigilosos, construímos **bases simuladas** em R ou Python que imitam carteiras reais.
+:::
+
+::: {.eixo}
+### 3 · Compartilhar
+Os resultados viram **materiais abertos** e **oficinas** de educação securitária para a comunidade interna e externa.
+:::
+:::
+
+## Publicados recentemente
+
+::: {#recentes}
+:::
+
+[Ver toda a biblioteca →](biblioteca/index.qmd)

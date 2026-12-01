@@ -1,0 +1,51 @@
+---
+title: "O projeto"
+---
+
+## Por que um observatório de sinistros?
+
+Precificar um seguro exige entender **com que frequência** os sinistros acontecem e **quanto** eles custam. Os dados reais das seguradoras, porém, são sigilosos. O observatório contorna esse obstáculo com **bases de dados simuladas**, construídas para reproduzir cenários realistas de diferentes ramos de seguro, e usa essas bases para formar estudantes e levar educação securitária à sociedade.
+
+## O que fazemos
+
+1. **Estudamos** modelos de frequência, de severidade e de perdas agregadas, e métodos de cálculo de prêmios.
+2. **Simulamos** carteiras de seguro em R e Python e analisamos os resultados.
+3. **Compartilhamos** o que aprendemos em apostilas digitais, vídeos, publicações nas redes sociais e oficinas abertas.
+
+## Equipe
+
+::: {.callout-note collapse="false"}
+## Coordenação
+**Prof. Leandro Ferreira**, Instituto de Ciências Sociais Aplicadas (ICSA), UNIFAL-MG
+:::
+
+### Discentes · ciclo 2027
+
+<!-- Atualize a lista a cada ciclo. Confirme com cada discente se autoriza a divulgação do nome. -->
+
+- Nome Sobrenome
+- Nome Sobrenome
+
+### Participaram em 2026
+
+- Ana Clara Rosa Rodrigues
+- Augusto Walter Oliveira
+- Giovanna Elias Maciel
+- Heberth Augusto Ribeiro Simão
+- Isabelly Rodrigues Santos
+- Luca Sampaio Beltrao Medina
+- Luiza Almeida Rodrigues de Souza
+- Nicole Antonieta de Brito
+- Ruan Carlos Fernandes Araujo da Costa
+- Samuel Aparecido Lopes Ribeiro
+
+## Vínculos
+
+- **Extensão:** projeto PREAE 10044, registrado no SIEC/UNIFAL-MG · Linha: Educação Profissional
+- **Pesquisa:** grupo CNPq *Núcleo de Estudos Interdisciplinares em Ciências Atuariais*
+- **Ensino:** Estatística, Fundamentos de Programação, Cálculo de Probabilidade, Matemática Atuarial, Inferência Estatística, Análise de Regressão, Teoria do Risco e Precificação Atuarial
+- **ODS 4:** Educação de Qualidade
+
+## Contato
+
+[]{.bi .bi-envelope} Escreva para <email-do-projeto@unifal-mg.edu.br>

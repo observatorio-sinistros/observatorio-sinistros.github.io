@@ -1,0 +1,43 @@
+---
+title: "Como contribuir"
+subtitle: "Guia rápido para discentes da equipe publicarem um novo material."
+---
+
+## Antes de começar (uma vez só)
+
+1. Crie uma conta no [GitHub](https://github.com) e peça à coordenação para ser adicionado(a) à organização **observatorio-sinistros**.
+2. Instale o [R](https://cran.r-project.org), o [RStudio](https://posit.co/download/rstudio-desktop/) e o [Quarto](https://quarto.org/docs/get-started/).
+3. No RStudio: *File → New Project → Version Control → Git* e cole o endereço do repositório do site.
+
+## Publicar um material novo
+
+1. **Copie** uma das pastas de exemplo dentro de `biblioteca/` e renomeie-a com um nome curto, sem acentos e com hífens (ex.: `apostila-perdas-agregadas`).
+2. **Edite** o `index.qmd` da pasta: título, descrição, autoria, data e categorias.
+3. **Coloque os arquivos** no lugar certo:
+
+   | Tipo | Pasta |
+   |------|-------|
+   | PDF de apostila | `arquivos/apostilas/` |
+   | Base de dados (CSV) | `arquivos/bases/` |
+   | Script R ou Python | `arquivos/scripts/` |
+   | Imagem de capa | dentro da própria pasta do material, como `capa.png` |
+   | Vídeo | **não vai para o GitHub**: publique no YouTube do projeto e cole o link |
+
+4. **Visualize** o site: na aba *Terminal* do RStudio, rode `quarto preview`.
+5. **Envie**: na aba *Git*, marque os arquivos alterados, escreva uma mensagem (ex.: "Adiciona apostila de perdas agregadas"), clique em *Commit* e depois em *Push*.
+
+Em um ou dois minutos o material aparece no site.
+
+## Categorias padronizadas
+
+Use sempre os mesmos nomes, com a mesma grafia, para os filtros funcionarem:
+
+- **Tipo:** `Apostila`, `Vídeo`, `Base de dados`, `Script R`, `Script Python`, `Relatório técnico`
+- **Ramo:** `Automóvel`, `Residencial`, `Vida`, `Saúde`, `Rural`, `Geral`
+
+## Regras da casa
+
+- Arquivos de no máximo **50 MB**. PDFs grandes devem ser comprimidos antes.
+- Todo material passa pela **revisão da coordenação** antes de ser publicado. Enquanto estiver em revisão, use `draft: true` no cabeçalho.
+- Bases de dados são **sempre simuladas**. Nunca publique dados reais de pessoas ou de seguradoras.
+- Escreva para quem **não é da área**: frases curtas, exemplos concretos e nenhuma fórmula sem explicação em palavras.
